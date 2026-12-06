@@ -1,0 +1,14 @@
+# Archivos generados por Maven
+target/
+
+# Configuración local de IDEs
+.idea/
+*.iml
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables de entorno con datos sensibles
+.env
